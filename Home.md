@@ -1,6 +1,6 @@
 Welcome to the Kyobo_Server wiki!
 
-# 📌 BASE URI: 
+# 📌BASE URI: 
 
 ## Main
 
