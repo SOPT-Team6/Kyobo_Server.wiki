@@ -1,6 +1,6 @@
 Welcome to the Kyobo_Server wiki!
 
-# 📌BASE URI: 
+# 📌BASE URI: 13.209.53.240:3000/
 
 | Method | Route | Info | Developer |
 |--------|-------|------|-----------|
