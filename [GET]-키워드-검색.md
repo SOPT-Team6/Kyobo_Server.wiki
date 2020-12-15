@@ -43,6 +43,11 @@
 ]
 ```
 
+200 이지만 빈 스트링인 경우
+```
+해당 조건에 만족하는 데이터가 없을 경우
+```
+
 400 Bad Request
 ```
 params가 null인 경우
@@ -51,4 +56,9 @@ params가 null인 경우
 404 Not Found
 ```
 경로가 잘못되었을 경우
+```
+
+500 INTERNAL_SERVER_ERROR
+```
+서버 내부 에러
 ```
