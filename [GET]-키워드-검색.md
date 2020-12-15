@@ -30,14 +30,6 @@
         },
         {
             "book_idx": 2,
-            "book_img": "jpg2",
-            "book_kind": "e-book",
-            "book_name": "해리포터",
-            "book_author": "누구더라",
-            "book_info": "잼"
-        },
-        {
-            "book_idx": 4,
             "book_img": "https://outsopt26.s3.ap-northeast-2.amazonaws.com/l4801781106341.jpg",
             "book_kind": "e-book",
             "book_name": "\n해리 포터와 비밀의 방: Harry Potter and the Chamber of Secrets",
