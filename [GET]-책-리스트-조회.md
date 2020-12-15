@@ -6,7 +6,34 @@
 ### 📌RESPONSE BODY
 #### 성공
 ```
-
+{
+    "status": 200,
+    "success": true,
+    "message": "리딩북리스트 가져오기 성공",
+    "data": [
+        {
+            "book_idx": 1,
+            "book_img": "https://outsopt26.s3.ap-northeast-2.amazonaws.com/l4808991239685.jpg",
+            "book_kind": "e-book",
+            "book_name": "해리 포터와 마법사의 돌: Harry Potter and the Philosopher's Stone",
+            "book_author": "J. K. 롤링"
+        },
+        {
+            "book_idx": 2,
+            "book_img": "https://outsopt26.s3.ap-northeast-2.amazonaws.com/l4801781106341.jpg",
+            "book_kind": "e-book",
+            "book_name": "인생은 소설이다",
+            "book_author": "기욤 뮈소"
+        },
+        {
+            "book_idx": 3,
+            "book_img": "https://outsopt26.s3.ap-northeast-2.amazonaws.com/l9788901243658.jpg",
+            "book_kind": "e-book",
+            "book_name": "백설공주에게 죽음을",
+            "book_author": "넬레 노이하우스"
+        }
+    ]
+}
 ```
 
 #### 실패
