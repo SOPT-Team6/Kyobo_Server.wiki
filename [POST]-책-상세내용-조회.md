@@ -9,6 +9,7 @@
     "book_idx" : 숫자입력
 }
 ```
+예) "book_idx" : 2
 
 ### 📌RESPONSE BODY
 ```
